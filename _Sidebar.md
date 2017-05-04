@@ -3,3 +3,5 @@
 **Cali Language Basics**
 * [The Hello World](https://github.com/cali-lang/cali.lang.base/wiki/The-Hello-World)
 * [OOP and Cali-Lang](https://github.com/cali-lang/cali.lang.base/wiki/OOP-and-Cali-Lang)
+* [Variables](https://github.com/cali-lang/cali.lang.base/wiki/Variables)
+* [Data Types](https://github.com/cali-lang/cali.lang.base/wiki/Data-Types)
