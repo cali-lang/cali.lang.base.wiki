@@ -9,3 +9,4 @@
 * [Conditional Statements](https://github.com/cali-lang/cali.lang.base/wiki/Conditional-Statements)
 * [Loops](https://github.com/cali-lang/cali.lang.base/wiki/Loops)
 * [Exception Handling](https://github.com/cali-lang/cali.lang.base/wiki/Exception-Handling)
+* [Operators](https://github.com/cali-lang/cali.lang.base/wiki/Operators)
