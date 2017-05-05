@@ -6,3 +6,4 @@
 * [Variables](https://github.com/cali-lang/cali.lang.base/wiki/Variables)
 * [Data Types](https://github.com/cali-lang/cali.lang.base/wiki/Data-Types)
 * [Functions](https://github.com/cali-lang/cali.lang.base/wiki/Functions)
+* [Conditional Statements](https://github.com/cali-lang/cali.lang.base/wiki/Conditional-Statements)
