@@ -14,3 +14,4 @@
 * [Static Classes](https://github.com/cali-lang/cali.lang.base/wiki/Static-Classes)
 * [Extern Classes and Functions](https://github.com/cali-lang/cali.lang.base/wiki/Extern-Classes-and-Functions)
 * [Modules](https://github.com/cali-lang/cali.lang.base/wiki/Modules)
+* [Intro to the Standard Library](https://github.com/cali-lang/cali.lang.base/wiki/Intro-to-the-Standard-Library)
