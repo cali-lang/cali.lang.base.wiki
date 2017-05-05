@@ -11,3 +11,4 @@
 * [Exception Handling](https://github.com/cali-lang/cali.lang.base/wiki/Exception-Handling)
 * [Operators](https://github.com/cali-lang/cali.lang.base/wiki/Operators)
 * [Inheritance](https://github.com/cali-lang/cali.lang.base/wiki/Inheritance)
+* [Static Classes](https://github.com/cali-lang/cali.lang.base/wiki/Static-Classes)
