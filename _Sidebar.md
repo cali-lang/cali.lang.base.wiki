@@ -12,3 +12,4 @@
 * [Operators](https://github.com/cali-lang/cali.lang.base/wiki/Operators)
 * [Inheritance](https://github.com/cali-lang/cali.lang.base/wiki/Inheritance)
 * [Static Classes](https://github.com/cali-lang/cali.lang.base/wiki/Static-Classes)
+* [Extern Classes and Functions](https://github.com/cali-lang/cali.lang.base/wiki/Extern-Classes-and-Functions)
