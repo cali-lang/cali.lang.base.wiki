@@ -12,7 +12,7 @@ Cali requires a recent JDK (>= 1.6) and version of maven. To build, simply clone
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
-[INFO] Building cali-lang.jar 1.0.0
+[INFO] Building cali-lang.jar 1.0.1
 [INFO] ------------------------------------------------------------------------
 [INFO]
 [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ cali.lang.base ---
@@ -21,7 +21,7 @@ Cali requires a recent JDK (>= 1.6) and version of maven. To build, simply clone
 
 
 [INFO] --- maven-assembly-plugin:2.4.1:single (make-assembly) @ cali.lang.base ---
-[INFO] Building jar: /home/austin/git/cali.lang.base/cali.lang.base/target/cali.lang.base-1.0.0-jar-with-dependencies.jar
+[INFO] Building jar: /home/austin/git/cali.lang.base/cali.lang.base/target/cali.lang.base-1.0.1-jar-with-dependencies.jar
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
@@ -39,7 +39,7 @@ If you want to embed Cali interpreter within another project, all you need to do
 <dependency>
     <groupId>com.cali-lang</groupId>
     <artifactId>cali.lang.base</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
@@ -51,7 +51,7 @@ Although this project is the base interpreter and is missing most common standar
 
 After building (see above) you can run the built JAR file with no args to get the program information.
 ```
-> java -jar target/cali.lang.base-1.0.0-jar-with-dependencies.jar 
+> java -jar target/cali.lang.base-1.0.1-jar-with-dependencies.jar 
 Cali-Lang Version 1.0
 Copyright 2017 Austin Lehman
 Apache License Version 2
@@ -62,7 +62,7 @@ Error, incorrect number of arguments. Expecting script file name.
 
 If you want to run the interpreter tests, run the following command. You should see something like the output below.
 ```
-> java -jar target/cali.lang.base-1.0.0-jar-with-dependencies.jar tests/interpreter.ca
+> java -jar target/cali.lang.base-1.0.1-jar-with-dependencies.jar tests/interpreter.ca
 Running Test [ Cali-Lang Interpreter ]:
  *** (local assignment) Assign variable null. ... PASSED
  *** (local assignment) Assign variable bool. ... PASSED
@@ -80,7 +80,7 @@ Elapsed: 0.282s
 
 There's also a very basic helloworld.ca file in the examples directory you may run.
 ```
-> java -jar target/cali.lang.base-1.0.0-jar-with-dependencies.jar examples/helloworld.ca
+> java -jar target/cali.lang.base-1.0.1-jar-with-dependencies.jar examples/helloworld.ca
 Wazzzap Cali!
 
 OS Information
